@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="98" viewBox="0 0 116 98" fill="none">
+  <defs>
+    <linearGradient id="sheet" x1="0" x2="0.7" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#e1ebe8"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="29" y1="22" x2="72" y2="88" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#70dcb2"/><stop offset=".46" stop-color="#23ae84"/><stop offset="1" stop-color="#007354"/>
+    </linearGradient>
+    <linearGradient id="shine" x1=".1" y1="0" x2=".9" y2="1">
+      <stop stop-color="#f7fff9" stop-opacity=".85"/><stop offset=".55" stop-color="#c8fff2" stop-opacity=".04"/><stop offset="1" stop-color="#3df9c2" stop-opacity=".6"/>
+    </linearGradient>
+    <linearGradient id="fold" x1=".55" y1=".5" x2=".15" y2=".95">
+      <stop stop-color="#e2fff4"/><stop offset="1" stop-color="#91e5c8"/>
+    </linearGradient>
+    <filter id="shadow" x="-60%" width="220%" y="-60%" height="240%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#1e493b" flood-opacity=".17"/>
+    </filter>
+    <filter id="green" x="-60%" width="220%" y="-60%" height="240%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#126247" flood-opacity=".24"/>
+    </filter>
+    <filter id="blur" x="-80%" width="260%" y="-200%" height="500%"><feGaussianBlur stdDeviation="4"/></filter>
+  </defs>
+  <ellipse cx="55" cy="87" rx="33" ry="3" fill="#3d856b" opacity=".23" filter="url(#blur)"/>
+  <g transform="rotate(12 67 44)" filter="url(#shadow)">
+    <rect x="39" y="6" width="55" height="70" rx="10" fill="url(#sheet)" stroke="#c5d6d0"/>
+    <rect x="40" y="7" width="53" height="67" rx="9" stroke="white"/>
+    <path d="M50 20h18m-18 8h33m-33 9h33m-33 9h33m-33 9h33m-33 9h33" stroke="#bdccc6" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+  </g>
+  <g transform="rotate(-9 51 52)" filter="url(#green)">
+    <path d="M22 25a9 9 0 0 1 9-9h27q3 0 5 2l14 14q2 2 2 5v39a9 9 0 0 1-9 9H31a9 9 0 0 1-9-9z" fill="url(#glass)" stroke="#008562" stroke-opacity=".42"/>
+    <path d="M23 26a9 9 0 0 1 9-9h26q3 0 5 2l13 13q2 2 2 5v38a9 9 0 0 1-9 9H32a9 9 0 0 1-9-9z" stroke="url(#shine)" stroke-width="1.5"/>
+    <path d="M23 60V26a9 9 0 0 1 9-9h26q3 0 5 2l12 12Q42 38 23 60" fill="#fff" opacity=".1"/>
+    <path d="M60 16.5v12a7 7 0 0 0 7 7h11.5" fill="url(#fold)" filter="url(#shadow)"/>
+    <rect x="33" y="43" width="35" height="29" rx="3.5" stroke="white" stroke-width="2.6"/>
+    <path d="M34 52.5h33M34 62h33M44.5 44v27" stroke="white" stroke-width="2.5"/>
+    <path d="M34.5 44.5h32v7h-32z" fill="#fff" opacity=".45"/>
+  </g>
+</svg>

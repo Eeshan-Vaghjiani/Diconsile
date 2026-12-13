@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1050" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="base" x1="0" y1=".1" x2=".8" y2="1">
+      <stop stop-color="#eff3f3"/><stop offset=".52" stop-color="#f5f7f6"/><stop offset="1" stop-color="#dfe9e6"/>
+    </linearGradient>
+    <radialGradient id="green" cx="0" cy=".8" r=".58">
+      <stop stop-color="#b3daca"/><stop offset="1" stop-color="#d3e9e0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="silver" x1=".5" y1=".2" x2=".85" y2=".75">
+      <stop stop-color="#f7faf9"/><stop offset=".47" stop-color="#e1e7e8"/><stop offset=".8" stop-color="#c8d4d2"/><stop offset="1" stop-color="#eff3f2"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1=".1" y1=".8" x2=".82" y2=".44">
+      <stop stop-color="#cee5dd"/><stop offset=".4" stop-color="#e9f2ef"/><stop offset="1" stop-color="#fff" stop-opacity=".15"/>
+    </linearGradient>
+    <linearGradient id="pearl" x1=".75" y1=".1" x2=".85" y2=".86">
+      <stop stop-color="#fff" stop-opacity=".96"/><stop offset=".46" stop-color="#e3ebeb"/><stop offset="1" stop-color="#fff" stop-opacity=".18"/>
+    </linearGradient>
+    <filter id="shadow" x="-45%" y="-45%" width="190%" height="190%">
+      <feDropShadow dx="-4" dy="14" stdDeviation="21" flood-color="#54766f" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1050" fill="url(#base)"/>
+  <rect width="1600" height="1050" fill="url(#green)"/>
+  <g stroke="#fff" stroke-opacity=".9" stroke-width="2">
+    <path d="M580-130C1010 50 1130 724 1790 620V-130z" fill="url(#silver)" filter="url(#shadow)"/>
+    <path d="M1030-110C1245 120 1360 538 1800 516V-110z" fill="url(#pearl)" filter="url(#shadow)"/>
+    <path d="M1210-150C1420 30 1470 390 1760 427V-150z" fill="url(#pearl)"/>
+    <path d="M-100 680C330 7 1295 1268 1750 600V1160H-100Z" fill="url(#ribbon)" filter="url(#shadow)"/>
+    <path d="M-110 836C362 55 1242 1336 1840 592V1210H-110Z" fill="url(#pearl)" opacity=".68" filter="url(#shadow)"/>
+    <path d="M-90 1010C262 107 1120 1360 1830 739V1180H-90Z" fill="url(#ribbon)" filter="url(#shadow)"/>
+    <path d="M-30 1140C255 230 1100 1400 1720 889V1180H-30Z" fill="url(#pearl)" opacity=".72" filter="url(#shadow)"/>
+  </g>
+</svg>
